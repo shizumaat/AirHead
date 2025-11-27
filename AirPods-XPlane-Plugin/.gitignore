@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+*.o
+*.xpl
+!releases/*.xpl
+
+# IDE and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Test files
+test_path
+test_path.cpp
+
+# Temporary files
+*.tmp
+*.log
+
