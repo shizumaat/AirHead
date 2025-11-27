@@ -501,3 +501,15 @@ AirHead/build/Build/Intermediates.noindex/XCBuildData/f99a0d6455b803e90f0e1330e6
 AirHead/build/Build/Intermediates.noindex/XCBuildData/c7a3215566242d4dcefed4469118f4c1.xcbuilddata/build-request.json
 AirHead/build/Build/Intermediates.noindex/XCBuildData/9b09b30ad1ec223d565b3c6dcdac2110.xcbuilddata/build-request.json
 AirHead/build/Build/Intermediates.noindex/XCBuildData/build.db
+
+# AirPods-XPlane-Plugin build artifacts
+AirPods-XPlane-Plugin/build/
+AirPods-XPlane-Plugin/*.o
+AirPods-XPlane-Plugin/*.xpl
+AirPods-XPlane-Plugin/CMakeCache.txt
+AirPods-XPlane-Plugin/CMakeFiles/
+AirPods-XPlane-Plugin/cmake_install.cmake
+AirPods-XPlane-Plugin/Makefile
+AirPods-XPlane-Plugin/test_path
+AirPods-XPlane-Plugin/test_path.cpp
+AirPods-XPlane-Plugin/~/**
